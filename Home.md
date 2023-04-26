@@ -2,12 +2,11 @@
 
 ## Table of Contents
 
-- [🚀 Getting Started](#getting-started)
-- [🎉 Creating a New Pipeline](#creating-a-new-pipeline)
-- [👀 Viewing Pipeline Details](#viewing-pipeline-details)
-- [📝 Editing Pipeline Definition](#editing-pipeline-definition)
-- [🔥 Activating and Deactivating Pipelines](#activating-and-deactivating-pipelines)
-- [🗑️ Deleting a Pipeline](#deleting-a-pipeline)
+- [🚀 Getting Started](#-getting-started)
+- [🎉 Creating a New Pipeline](#-creating-a-new-pipeline)
+- [👀 Viewing Pipeline Details](#-viewing-pipeline-details)
+- [📝 Editing Pipeline Definition](#-editing-pipeline-definition)
+- [🗑️ Deleting a Pipeline](#%EF%B8%8F-deleting-a-pipeline)
 
 ## 🚀 Getting Started
 
